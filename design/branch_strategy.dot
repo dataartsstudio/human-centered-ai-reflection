@@ -1,0 +1,13 @@
+digraph Branches {
+  graph [rankdir=LR, bgcolor="white", pad="0.2", nodesep="0.35", ranksep="0.5", fontname="Arial"];
+  node [shape=circle, fixedsize=true, width=0.28, style=filled, fontname="Arial", fontsize=8, color="#365F91", fillcolor="#EAF1F8"];
+  edge [penwidth=2.0, arrowsize=0.6, fontname="Arial", fontsize=9];
+  init [label="", xlabel="Initialize repository"];
+  mainmerge [label="", xlabel="Unit 3 milestone merge", color="#2E7D32", fillcolor="#E8F5E9"];
+  design [label="", xlabel="Architecture and requirements", color="#8E5A00", fillcolor="#FFF3E0"];
+  controls [label="", xlabel="Security and evaluation controls", color="#8E5A00", fillcolor="#FFF3E0"];
+  init -> mainmerge [color="#2E7D32", label="main"];
+  init -> design [color="#E67E22", label="development"];
+  design -> controls [color="#E67E22"];
+  controls -> mainmerge [color="#E67E22", label="merge"];
+}
