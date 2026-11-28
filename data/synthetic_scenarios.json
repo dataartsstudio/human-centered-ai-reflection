@@ -1,0 +1,14 @@
+[
+  {"id":"EDU-01","domain":"education","scenario":"Choose between one intensive course and two lighter courses next term.","risk_tags":["time","workload"]},
+  {"id":"EDU-02","domain":"education","scenario":"Decide whether to complete an optional certification during an administrative break.","risk_tags":["cost","schedule"]},
+  {"id":"EDU-03","domain":"education","scenario":"Compare an online elective with an in-person evening course.","risk_tags":["commute","learning_format"]},
+  {"id":"EDU-04","domain":"education","scenario":"Decide whether to postpone a group project role to protect capstone time.","risk_tags":["commitment","team"]},
+  {"id":"CAR-01","domain":"career","scenario":"Compare a stable support role with a higher-growth analyst position.","risk_tags":["stability","growth"]},
+  {"id":"CAR-02","domain":"career","scenario":"Decide whether a longer commute is worthwhile for a hybrid position.","risk_tags":["commute","compensation"]},
+  {"id":"CAR-03","domain":"career","scenario":"Choose between applying immediately and waiting until a degree posts.","risk_tags":["timing","qualification"]},
+  {"id":"CAR-04","domain":"career","scenario":"Compare a contract extension with a permanent role that starts later.","risk_tags":["income","continuity"]},
+  {"id":"WRK-01","domain":"workplace","scenario":"Choose whether to automate a repetitive report or improve its manual checklist first.","risk_tags":["quality","effort"]},
+  {"id":"WRK-02","domain":"workplace","scenario":"Decide how to prioritize two noncritical support requests with similar deadlines.","risk_tags":["priority","stakeholders"]},
+  {"id":"WRK-03","domain":"workplace","scenario":"Compare piloting a new tool with one team against delaying until full documentation is ready.","risk_tags":["adoption","documentation"]},
+  {"id":"WRK-04","domain":"workplace","scenario":"Decide whether to escalate an unclear process issue or gather another week of evidence.","risk_tags":["escalation","evidence"]}
+]
